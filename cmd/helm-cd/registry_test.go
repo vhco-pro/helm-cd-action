@@ -13,7 +13,7 @@ func TestRegistryRoundTrip(t *testing.T) {
 		t.Skip("set HELM_TEST_OCI=1 to run against a disposable TLS registry")
 	}
 	root := testRegistry(t)
-	workspace, err := filepath.Abs("../../..")
+	workspace, err := filepath.Abs("../..")
 	if err != nil {
 		t.Fatal(err)
 	}
